@@ -14,7 +14,10 @@ const navItems = [
     { name: "About", to: "about" },
     { name: "Frameworks", to: "frameworks" },
     { name: "College Project", to: "works" }, // Mapping "College Project" to Selected Works section
+    { name: "Journey", to: "journey" },
     { name: "Contacts", to: "contact" },
+
+
 ];
 
 export default function Navigation() {
